@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm a junior at Lafayette College studying electrical and computer engineering. I am interested in learning more about software engineering and website/game development. I enjoy skiing, baking, and reading in my spare time.
+
 <!--
 **karenshimp/karenshimp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
