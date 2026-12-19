@@ -1,6 +1,9 @@
-## Hi there 👋
+## Hi, I'm Karen 👋
 
-I'm a junior at Lafayette College studying electrical and computer engineering. I am interested in learning more about software engineering and website/game development. I enjoy skiing, baking, and reading in my spare time.
+I'm a senior at Lafayette College studying Electrical and Computer Engineering. I'm interested in software, embedded systems, and computer architecture. In my spare time, I enjoy reading, baking/cooking, birdwatching, painting, and skiing.
+
+[LinkedIn](https://www.linkedin.com/in/karen-shimp)
+
 
 <!--
 **karenshimp/karenshimp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
