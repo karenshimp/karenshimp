@@ -1,6 +1,6 @@
 ## Hi, I'm Karen 👋
 
-I'm a senior at Lafayette College studying Electrical and Computer Engineering. I'm interested in software, embedded systems, and computer architecture. In my spare time, I enjoy reading, baking/cooking, birdwatching, painting, and skiing.
+I'm a senior at Lafayette College studying Electrical and Computer Engineering. I'm interested in software, embedded systems, and computer architecture. In my spare time, I enjoy reading, baking, cooking, birdwatching, painting, and skiing.
 
 [LinkedIn](https://www.linkedin.com/in/karen-shimp)
 
